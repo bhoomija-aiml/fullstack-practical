@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Course</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Edit Course</h1>
+
+    <form action="/courses/<%= course._id %>?_method=PUT" method="POST">
+        <input value="<%= course.courseName %>" disabled><br><br>
+        <input value="<%= course.price %>" name="price" required><br><br>
+        <input value="<%= course.image %>" name="image" required><br><br>
+        <input value="<%= course.duration %>" name="duration" required><br><br>
+        <input value="<%= course.courseStartDate.toISOString().slice(0,10) %>" name="courseStartDate" type="date" required><br><br>
+        <button>Update</button>
+    </form>
+
+    <a href="/courses">⬅ Back</a>
+</div>
+
+</body>
+</html>

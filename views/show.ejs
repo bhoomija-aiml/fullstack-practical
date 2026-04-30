@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div>Course App</div>
+    <div>
+        <a href="/courses">All Courses</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="details">
+        <h1><%= course.courseName %></h1>
+
+        <p><strong>Price:</strong> ₹<%= course.price %></p>
+        <p><strong>Duration:</strong> <%= course.duration %></p>
+        <p><strong>Start Date:</strong> <%= course.courseStartDate.toDateString() %></p>
+
+        <div style="margin-top: 1rem;">
+            <a href="/courses/<%= course._id %>/edit" class="btn">Edit</a>
+
+            <form action="/courses/<%= course._id %>/delete?_method=DELETE" method="POST" style="display:inline;">
+                <button class="btn-danger">Delete</button>
+            </form>
+        </div>
+
+        <br>
+        <a href="/courses">⬅ Back</a>
+    </div>
+
+</div>
+
+</body>
+</html>

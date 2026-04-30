@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Course</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Add Course</h1>
+
+    <form action="/courses" method="POST">
+        <input name="courseName" placeholder="Course Name" required><br><br>
+        <input name="price" placeholder="Price" required><br><br>
+        <input name="image" placeholder="Image URL" required><br><br>
+        <input name="duration" placeholder="Duration" required><br><br>
+        <input name="courseStartDate" type="date" required><br><br>
+        <button>Add Course</button>
+    </form>
+
+    <a href="/courses">⬅ Back</a>
+</div>
+
+</body>
+</html>
